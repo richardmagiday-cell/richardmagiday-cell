@@ -25,7 +25,7 @@ A web and mobile app that finds nearby restaurant meals to fit your calorie goal
 `MongoDB` `Express` `React` `Node.js` `TypeScript` `Flutter`
 
 ### [Movie Night Matcher](https://github.com/richardmagiday-cell/movie-night-matcher)
-Friends join a room and swipe on the same movies until everyone matches, then see where to stream it.
+Friends join a room and swipe on the same movies until everyone matches, then see where to stream it. **[Live demo](https://richardmagiday-cell.github.io/movie-night-matcher/)** (open two tabs to play both sides)
 `React` `TypeScript` `Firebase` `TMDB API`
 
 ### [Study Spot Finder](https://github.com/richardmagiday-cell/study-spot-finder)
